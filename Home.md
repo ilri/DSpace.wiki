@@ -1,2 +1,2 @@
-# CGIAR + DSpace = CGSpace
+# Welcome
 Welcome to the CGSpace wiki!
