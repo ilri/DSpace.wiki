@@ -21,7 +21,8 @@ Assuming you want to add a new, custom metadata field to DSpace (ie `cg.subject.
   - `xmlui.ArtifactBrowser.ConfigurableBrowse.title.metadata.icardasubject`
   - `xmlui.ArtifactBrowser.ConfigurableBrowse.trail.metadata.icardasubject`
   - `xmlui.ArtifactBrowser.Navigation.browse_icardasubject`
-  - `xmlui.ArtifactBrowser.SimpleSearch.filter.icardasubject`? Only if we want to be able to search from Advanced Search, aka `/discover`...
+  - `xmlui.ArtifactBrowser.SimpleSearch.filter.icardasubject`? -> "Advanced Search", aka `/discover` search page
+  - `xmlui.ArtifactBrowser.AdvancedSearch.type_icardasubject` -> sidebar facet title!
 - Add to Atmire CUA or Listings and Reports?
   - `dspace/config/modules/atmire-listings-and-reports.cfg`
   - `dspace/config/modules/atmire-cua.cfg`
