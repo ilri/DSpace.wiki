@@ -23,3 +23,5 @@ Assuming you want to add a new, custom metadata field to DSpace (ie `cg.subject.
   - `xmlui.ArtifactBrowser.ConfigurableBrowse.trail.metadata.icardasubject`
   - `xmlui.ArtifactBrowser.Navigation.browse_icardasubject`
 - Add to Atmire CUA or Listings and Reports?
+
+## Adding a new XMLUI theme
