@@ -22,6 +22,8 @@ Assuming you want to add a new, custom metadata field to DSpace (ie `cg.subject.
   - `xmlui.ArtifactBrowser.ConfigurableBrowse.trail.metadata.icardasubject`
   - `xmlui.ArtifactBrowser.Navigation.browse_icardasubject`
   - `xmlui.ArtifactBrowser.SimpleSearch.filter.icardasubject`? Only if we want to be able to search from Advanced Search, aka `/discover`...
-- Add to Atmire CUA or Listings and Reports? `dspace/config/modules/atmire-listings-and-reports.cfg`?
+- Add to Atmire CUA or Listings and Reports?
+  - `dspace/config/modules/atmire-listings-and-reports.cfg`
+  - `dspace/config/modules/atmire-cua.cfg`
 
 ## Adding a new XMLUI theme
