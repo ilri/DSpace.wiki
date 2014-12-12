@@ -13,7 +13,6 @@ Assuming you want to add a new, custom metadata field to DSpace (ie `cg.subject.
 - Add to metadata registry (control panel)
 - Add to browse indexes (`dspace.cfg`)?
   - `webui.browse.index.21 = icardasubject:metadata:cg.subject.icarda:text`
-- ~~Add to search indexes (`dspace.cfg`)?~~ Lucene only! DSpace 3.x!
 - Add to search filters in `discovery.xml`
 - Add to sidebar facets in `discovery.xml`
 - Add strings to `messages.xml`
