@@ -19,11 +19,12 @@ Assuming you want to add a new, custom metadata field to DSpace (ie `cg.subject.
   - `xmlui.ArtifactBrowser.AdvancedSearch.type_icardasubject` -> sidebar facet title!
   - `xmlui.ArtifactBrowser.ConfigurableBrowse.icardasubject.column_heading` -> Browse sidebar column heading
   - `xmlui.ArtifactBrowser.ConfigurableBrowse.title.metadata.icardasubject` -> Shown in Browse results
-  - `xmlui.ArtifactBrowser.ConfigurableBrowse.trail.metadata.icardasubject` -> Show in Browse results
+  - `xmlui.ArtifactBrowser.ConfigurableBrowse.trail.metadata.icardasubject` -> Shown in Browse results
   - `xmlui.ArtifactBrowser.Navigation.browse_icardasubject` -> Text in Browse sidebar
   - `xmlui.ArtifactBrowser.SimpleSearch.filter.icardasubject`? -> "Advanced Search", aka `/discover` search page
   - `xmlui.reporting-suite.statistics.graph-editor.data-source.dataset.option.icardasubject`
   - `xmlui.reporting-suite.statistics.contentanalysis.icardasubject`
+  - `xmlui.Discovery.AbstractSearch.type_icardasubject` -> Shown in in Discovery "View more" results
 - Add to Atmire CUA or Listings and Reports?
   - `dspace/config/modules/atmire-listings-and-reports.cfg`
   - `dspace/config/modules/atmire-cua.cfg`
