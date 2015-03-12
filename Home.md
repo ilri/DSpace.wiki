@@ -33,3 +33,5 @@ Assuming you want to add a new, custom metadata field to DSpace (ie `cg.subject.
   - copy theme to `dspace/modules/xmlui/src/main/webapp/themes`
   - things to check for:
     - banner name `banner.jpg` or `banner.png`
+    - add Google Analytics code
+    - add handle for XMLUI theme to `dspace/config/xmlui.xconf`
