@@ -30,3 +30,6 @@ Assuming you want to add a new, custom metadata field to DSpace (ie `cg.subject.
   - `dspace/config/modules/atmire-cua.cfg`
 
 ## Adding a new XMLUI theme
+  - copy theme to `dspace/modules/xmlui/src/main/webapp/themes`
+  - things to check for:
+    - banner name `banner.jpg` or `banner.png`
