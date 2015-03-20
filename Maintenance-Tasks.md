@@ -18,3 +18,5 @@ This method uses DSpace's own methods for metadata editing, and should therefore
 
 ### Moving many collections
 Moving many collections is more tricky, and requires raw SQL commands and full re-indexing. Heavily dependent on the DSpace version you're using; 3.x, 4.x, and 5.x all have different behaviors with regards to what is stored in SQL vs Solr, not to mention differences in the SQL schema itself!
+
+An example shell script I wrote once to do batch collection moves via SQL during DSpace 3.x era: https://gist.github.com/alanorth/392c4660e8b022d99dfa
