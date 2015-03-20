@@ -8,12 +8,13 @@ In DSpace you move communities by changing the relationship it has with its pare
 Unlike communities, there is no tool for moving collections. An easy method to move a collection to a new community, however, is:
 
 - Create the collection in the new community
-- Export the metadata (CSV) of the old collection
-- Edit the `collection` column to reflect the new collection
-- Re-import
+- Export the metadata (CSV) of the old collection using the "Export Metadata" option in the DSpace web interface
+- Edit the `collection` column in the CSV to reflect the new collection
+- Re-import into DSpace web interface via "Import Metadata"
+- Edit the new collection to add authorizations from the old collection
 - Delete the old collection
 
-After this you need to make sure to re-create the collection's authorizations!
+This method uses DSpace's own methods for metadata editing, and should therefore be safe for **any** DSpace version.
 
 ### Moving many collections
-Moving many collections is more tricky, and requires raw SQL commands and full re-indexing.
+Moving many collections is more tricky, and requires raw SQL commands and full re-indexing. Heavily dependent on the DSpace version you're using; 3.x, 4.x, and 5.x all have different behaviors with regards to what is stored in SQL vs Solr, not to mention differences in the SQL schema itself!
