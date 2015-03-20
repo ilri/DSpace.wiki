@@ -13,4 +13,7 @@ Unlike communities, there is no tool for moving collections. An easy method to m
 - Re-import
 - Delete the old collection
 
+After this you need to make sure to re-create the collection's authorizations!
+
+### Moving many collections
 Moving many collections is more tricky, and requires raw SQL commands and full re-indexing.
