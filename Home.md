@@ -25,9 +25,10 @@ Assuming you want to add a new, custom metadata field to DSpace (ie `cg.subject.
   - `xmlui.reporting-suite.statistics.graph-editor.data-source.dataset.option.icardasubject`
   - `xmlui.reporting-suite.statistics.contentanalysis.icardasubject`
   - `xmlui.Discovery.AbstractSearch.type_icardasubject` -> Shown in Discovery "View more" results
-- Add to Atmire CUA or Listings and Reports?
+- Add strings to Atmire modules:
   - `dspace/config/modules/atmire-listings-and-reports.cfg`
   - `dspace/config/modules/atmire-cua.cfg`
+  - `dspace/modules/additions/src/main/resources/Messages.properties`
 
 ## Adding a new XMLUI theme
   - copy theme to `dspace/modules/xmlui/src/main/webapp/themes`
