@@ -4,6 +4,15 @@ A cheat sheet for DSpace maintenance tasks. DSpace administration is tricky so t
 ## Moving communities
 In DSpace you move communities by changing the relationship it has with its parent. There is a tool for moving collections but it requires using the `dspace` command line utility.
 
+```console
+# /path/to/bin/dspace community-filiator --remove --parent=10568/171 --child=10568/311
+...
+Defiliation complete. Community: '26' is no longer a child of community: '9'
+# /path/to/bin/dspace community-filiator --set --parent=10568/27868 --child=10568/311
+...
+Filiation complete. Community: '139' is parent of community: '26'
+```
+
 ## Moving collections
 Unlike communities, there is no tool for moving collections. One method to move a collection to a new community, however, is to move the collection's items instead:
 
