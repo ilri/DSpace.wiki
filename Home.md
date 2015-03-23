@@ -4,7 +4,7 @@ Welcome to the CGSpace wiki! Here I intend to write notes, document procedures, 
 ## Contribution guidelines
 
 - File an issue so we can document and discuss
-- Make a pull request with a fix
+- Make a pull request with a fix against `4_x-dev` branch
 - Coding standards... no white space!
 
 ## Adding new metadata 
