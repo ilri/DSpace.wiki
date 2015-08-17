@@ -5,3 +5,9 @@
 ```
 # select * from metadatavalue where text_value='2015-03-09T17:51:03Z';
 ```
+
+**item_id to handle**:
+
+```
+# select handle from item, handle where handle.resource_id = item.item_id AND item.item_id = '22563';
+```
