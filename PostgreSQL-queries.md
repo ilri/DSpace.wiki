@@ -11,3 +11,9 @@
 ```
 # select handle from item, handle where handle.resource_id = item.item_id AND item.item_id = '22563';
 ```
+
+## List of metadata_field_id
+
+- 11:  dc.date.accessioned
+- 12:
+- 15: dc.date.issued
