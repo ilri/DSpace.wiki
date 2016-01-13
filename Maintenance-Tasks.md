@@ -26,7 +26,7 @@ Unlike communities, there is no tool for moving collections. One method to move 
 This method uses DSpace's own methods for metadata editing, and should therefore be safe for **any** DSpace version. The downside is that the collection gets a new handle, so links to the old one won't work.
 
 ## Moving collections (option 2)
-You can alter the collection's parent community relationship using raw SQL commands. The process can be automated with a script, for example (tested with 3.x, 4.x, and 5.x): https://gist.github.com/alanorth/392c4660e8b022d99dfa
+You can alter the collection's parent community relationship using raw SQL commands. The process can be automated with a script, for example (tested with 3.x, 4.x, and 5.x): [move_collections.sh](https://gist.github.com/alanorth/392c4660e8b022d99dfa)
 
 After that the collection will appear in the new community immediately, but you need to clear the Cocoon cache so that the collection's breadcrumb trail displays the correct hierarchy. I don't think a reindex is necessary after moving collections, as no metadata has changed.
 
