@@ -13,7 +13,7 @@ Defiliation complete. Community: '26' is no longer a child of community: '9'
 Filiation complete. Community: '139' is parent of community: '26'
 ```
 
-## Moving collections
+## Moving collections (option 1)
 Unlike communities, there is no tool for moving collections. One method to move a collection to a new community, however, is to move the collection's items instead:
 
 - Create the collection in the new community
@@ -25,12 +25,10 @@ Unlike communities, there is no tool for moving collections. One method to move 
 
 This method uses DSpace's own methods for metadata editing, and should therefore be safe for **any** DSpace version. The downside is that the collection gets a new handle, so links to the old one won't work.
 
-### Moving many collections
-Moving many collections is more tricky, and requires raw SQL commands and full re-indexing. Heavily dependent on the DSpace version you're using; 3.x, 4.x, and 5.x all have different behaviors with regards to what is stored in SQL vs Solr, not to mention differences in the SQL schema itself!
+## Moving collections (option 2)
+You can alter the collection's parent community relationship using raw SQL commands. The process can be automated with a script, for example (tested with 3.x, 4.x, and 5.x): https://gist.github.com/alanorth/392c4660e8b022d99dfa
 
-An example shell script I wrote once to do batch collection moves via SQL during DSpace 3.x era: https://gist.github.com/alanorth/392c4660e8b022d99dfa
-
-After that it seems you only need to delete the cocoon cache (from the web control panel) in order to get the collection's breadcrumb trail to show the proper hierarchy.
+After that the collection will appear in the new community immediately, but you need to clear the Cocoon cache so that the collection's breadcrumb trail displays the correct hierarchy. I don't think a reindex is necessary after moving collections, as no metadata has changed.
 
 ## Re-indexing an item / collection after manual metadata edit
 For example, deleting a metadatavalue record with an invalid dc.date.issued value (here "s.f." is Spanish for sin fecha / no date, which of course isn't ISO 8601!). In PostgreSQL:
