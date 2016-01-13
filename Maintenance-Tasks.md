@@ -30,6 +30,8 @@ Moving many collections is more tricky, and requires raw SQL commands and full r
 
 An example shell script I wrote once to do batch collection moves via SQL during DSpace 3.x era: https://gist.github.com/alanorth/392c4660e8b022d99dfa
 
+After that it seems you only need to delete the cocoon cache (from the web control panel) in order to get the collection's breadcrumb trail to show the proper hierarchy.
+
 ## Re-indexing an item / collection after manual metadata edit
 For example, deleting a metadatavalue record with an invalid dc.date.issued value (here "s.f." is Spanish for sin fecha / no date, which of course isn't ISO 8601!). In PostgreSQL:
 
