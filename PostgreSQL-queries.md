@@ -18,10 +18,19 @@
 # select * from metadatafieldregistry;
 ```
 
-**Move metadata fields from one to another**
+**Move metadata fields from one to another**:
 
 ```
 # update metadatavalue set metadata_field_id=109 where metadata_field_id=66;
 ```
 
 Where `109` is the ID of the new field, and `66` is the ID of the old field. IDs come from the `metadatafieldregistry` (see above). Make sure to do a full Discovery reindex afterwards (`index-discovery -bf`).
+
+**Delete blank metadata values**:
+
+```
+# delete from metadatavalue where resource_type_id=2 and text_value='';
+DELETE 226
+```
+
+Requires a full Discovery reindex afterwards (`index-discovery -bf`).
