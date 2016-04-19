@@ -34,3 +34,15 @@ DELETE 226
 ```
 
 Requires a full Discovery reindex afterwards (`index-discovery -bf`).
+
+**Get handles for items that are using a given metadata field, ie `dc.Species.animal` (105)**:
+
+```
+# select handle from item, handle where handle.resource_id = item.item_id AND item.item_id in (select resource_id from metadatavalue where resource_type_id=2 and metadata_field_id=105);
+   handle
+-------------
+ 10568/10298
+ 10568/16413
+ 10568/16774
+ 10568/34487
+```
