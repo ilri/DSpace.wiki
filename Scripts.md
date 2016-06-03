@@ -3,4 +3,4 @@ Various scripts to help with maintenance tasks.
 
 - [migrate-fields.sh](https://gist.github.com/alanorth/714da46138e6c619eec49d15a65a9413) — Migrate metadata fields from one to another
 - [move-collections.sh](https://gist.github.com/alanorth/e60b530ed4989df0c731afbb0c640515) — Move collections from one community to another
-- [generate-thumbnails.py](https://gist.github.com/alanorth/2206f24483fe5f0454fc) — Download PDFs and create thumbnails
+- [generate-thumbnails.py](https://gist.github.com/alanorth/2206f24483fe5f0454fc) — Download PDFs from a CSV file and create thumbnails for use with SAFBuilder
