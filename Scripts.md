@@ -4,4 +4,5 @@ Various scripts to help with maintenance tasks.
 - [migrate-fields.sh](https://gist.github.com/alanorth/714da46138e6c619eec49d15a65a9413) — Migrate metadata fields from one to another
 - [move-collections.sh](https://gist.github.com/alanorth/e60b530ed4989df0c731afbb0c640515) — Move collections from one community to another
 - [generate-thumbnails.py](https://gist.github.com/alanorth/2206f24483fe5f0454fc) — Download PDFs from a CSV file and create thumbnails for use with SAFBuilder
-- [fix-metadata-values.py](https://gist.github.com/alanorth/df92cbfb54d762ba21b28f7cd83b6897) — Find and replace metadata values in the DSpace SQL database.
+- [fix-metadata-values.py](https://gist.github.com/alanorth/df92cbfb54d762ba21b28f7cd83b6897) — Find and replace metadata values in the DSpace SQL database
+- [delete-metadata-values.py](https://gist.github.com/alanorth/bd7d58c947f686401a2b1fadc78736be) — Delete values in the DSpace SQL database based on a column in a CSV
