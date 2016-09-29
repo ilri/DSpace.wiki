@@ -1,12 +1,12 @@
 # PostgreSQL queries
 
-**Find metadata_field_id for known text_value:**
+**Find the `metadata_field_id` for a known `text_value`:**
 
 ```
 # select * from metadatavalue where text_value='2015-03-09T17:51:03Z';
 ```
 
-**item_id or resource_id to handle**:
+**`item_id` or `resource_id` to handle**:
 
 ```
 # select handle from item, handle where handle.resource_id = item.item_id AND item.item_id = '22563';
@@ -18,7 +18,7 @@
 # select * from metadatafieldregistry;
 ```
 
-**Move metadata fields from one to another**:
+**Move metadata values from one field to another**:
 
 ```
 # update metadatavalue set metadata_field_id=109 where metadata_field_id=66;
@@ -33,7 +33,7 @@ Where `109` is the ID of the new field, and `66` is the ID of the old field. IDs
 DELETE 226
 ```
 
-Requires a full Discovery reindex afterwards (`index-discovery -bf`).
+Requires a full Discovery reindex afterwards (`index-discovery -b`).
 
 **Get handles for items that are using a given metadata field, ie `dc.Species.animal` (105)**:
 
