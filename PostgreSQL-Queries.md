@@ -24,7 +24,7 @@
 # update metadatavalue set metadata_field_id=109 where metadata_field_id=66;
 ```
 
-Where `109` is the ID of the new field, and `66` is the ID of the old field. IDs come from the `metadatafieldregistry` (see above). Make sure to do a full Discovery reindex afterwards (`index-discovery -bf`).
+Where `109` is the ID of the new field, and `66` is the ID of the old field. IDs come from the `metadatafieldregistry` (see above). Make sure to do a full Discovery reindex afterwards (`index-discovery -b`).
 
 **Delete blank metadata values**:
 
