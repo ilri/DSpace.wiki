@@ -1,5 +1,5 @@
 # Scripts
-Various scripts to help with maintenance and batch tasks.
+Various scripts to help with maintenance and batch tasks in the DSpace PostgreSQL database.
 
 - [migrate-fields.sh](https://gist.github.com/alanorth/714da46138e6c619eec49d15a65a9413) — Migrate metadata fields from one to another
 - [move-collections.sh](https://gist.github.com/alanorth/e60b530ed4989df0c731afbb0c640515) — Move collections from one community to another
