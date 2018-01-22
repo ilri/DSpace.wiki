@@ -6,4 +6,4 @@ Various scripts to help with maintenance and batch tasks in the DSpace PostgreSQ
 - [generate-thumbnails.py](https://gist.github.com/alanorth/2206f24483fe5f0454fc) — Download PDFs from a CSV file and create thumbnails for use with SAFBuilder
 - [fix-metadata-values.py](https://gist.github.com/alanorth/df92cbfb54d762ba21b28f7cd83b6897) — Find and replace metadata values in the PostgreSQL database (from CSV)
 - [delete-metadata-values.py](https://gist.github.com/alanorth/bd7d58c947f686401a2b1fadc78736be) — Delete values in the PostgreSQL database (from a column in a CSV)
-- [rest-parse-collections.py ](https://gist.github.com/alanorth/ddd7f555f0e487fe0e9d3eb4ff26ce50) — Quickly find all collections under a given community using the DSpace REST API
+- [rest-find-collections.py ](https://gist.github.com/alanorth/ddd7f555f0e487fe0e9d3eb4ff26ce50) — Quickly find all collections under a given community using the DSpace REST API
