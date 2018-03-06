@@ -8,3 +8,4 @@ Various scripts to help with maintenance and batch tasks in the DSpace PostgreSQ
 - [delete-metadata-values.py](https://gist.github.com/alanorth/bd7d58c947f686401a2b1fadc78736be) — Delete values in the PostgreSQL database (from a column in a CSV)
 - [rest-find-collections.py](https://gist.github.com/alanorth/ddd7f555f0e487fe0e9d3eb4ff26ce50) — Quickly find all collections under a given community using the DSpace REST API
 - [resolve-orcids.py](https://gist.github.com/alanorth/57a88379126d844563c1410bd7b8d12b) — Query the public ORCID API for names associated with ORCID identifiers, optionally from a DSpace authority Solr core.
+- [orcid-authority-to-item.py](https://gist.github.com/alanorth/24d8081a5dc25e2a4e27e548e7e2389c) — Map ORCID identifiers from DSpace's Solr authority core to PostgreSQL by creating new cg.creator.id fields in each matching item.
