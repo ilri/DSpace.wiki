@@ -9,7 +9,7 @@
 **`item_id` or `resource_id` to handle**:
 
 ```
-# select handle from item, handle where handle.resource_id = item.item_id AND item.item_id = '22563';
+# select handle from item, handle where handle.resource_id = item.item_id AND item.item_id = '22563' and handle.resource_type_id=2;
 ```
 
 **List all metadata fields and their IDs**:
