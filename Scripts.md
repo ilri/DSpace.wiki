@@ -10,3 +10,4 @@ Various scripts to help with maintenance and batch tasks in the DSpace PostgreSQ
 - [resolve-orcids.py](https://gist.github.com/alanorth/57a88379126d844563c1410bd7b8d12b) — Query the public ORCID API for names associated with ORCID identifiers, optionally from a DSpace authority Solr core.
 - [orcid-authority-to-item.py](https://gist.github.com/alanorth/24d8081a5dc25e2a4e27e548e7e2389c) — Map ORCID identifiers from DSpace's Solr authority core to PostgreSQL by creating new cg.creator.id fields in each matching item.
 - [add-orcid-identifiers-csv.py](https://gist.github.com/alanorth/a49d85cd9c5dea89cddbe809813a7050) — Add ORCID identifiers to items for a given author name from CSV.
+- [add-dc-rights.py](https://gist.github.com/alanorth/4ff81d5f65613814a66cb6f84fdf1fc5) — Add usage rights (dc.rights) to items from CSV. 
